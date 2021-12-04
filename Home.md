@@ -1,10 +1,9 @@
 # SimpleSkills Wiki
 ## Useful Links For Server Owners and Players
 - [What is SimpleSkills?](https://github.com/dmccoystephenson/SimpleSkills/wiki/What-is-this%3F)
-- [User Guide](https://github.com/dmccoystephenson/SimpleSkills/wiki/Guide)
-- [List of Commands](https://github.com/dmccoystephenson/SimpleSkills/wiki/Commands)
-- [FAQ](https://github.com/dmccoystephenson/SimpleSkills/wiki/FAQ)
-- [Major Version Changes](https://github.com/dmccoystephenson/SimpleSkills/wiki/Major-Version-Changes) (coming soon)
+- [User Guide](https://github.com/dmccoystephenson/SimpleSkills/wiki/Guide) (coming soon)
+- [List of Commands](https://github.com/dmccoystephenson/SimpleSkills/wiki/Commands) (coming soon)
+- [FAQ](https://github.com/dmccoystephenson/SimpleSkills/wiki/FAQ) (coming soon)
 - [Releases](https://github.com/dmccoystephenson/SimpleSkills/releases)
 
 ## Project Planning
