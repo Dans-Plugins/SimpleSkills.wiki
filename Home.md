@@ -2,7 +2,7 @@
 ## Useful Links For Server Owners and Players
 - [What is SimpleSkills?](https://github.com/dmccoystephenson/SimpleSkills/wiki/What-is-this%3F)
 - [User Guide](https://github.com/dmccoystephenson/SimpleSkills/wiki/Guide) (coming soon)
-- [List of Commands](https://github.com/dmccoystephenson/SimpleSkills/wiki/Commands) (coming soon)
+- [List of Commands](https://github.com/dmccoystephenson/SimpleSkills/wiki/Commands)
 - [FAQ](https://github.com/dmccoystephenson/SimpleSkills/wiki/FAQ) (coming soon)
 - [Releases](https://github.com/dmccoystephenson/SimpleSkills/releases)
 
