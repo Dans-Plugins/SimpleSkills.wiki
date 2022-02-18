@@ -5,6 +5,7 @@
 - Farming
 - Mining
 - Quarrying
+- Woodcutting
 
 ## Movement
 - Athlete
@@ -21,7 +22,7 @@
 - Fishing
 - Hardiness
 - Monster Hunting
-- Strength
+- Combat
 
 
 # Skills and Additional Information
@@ -41,12 +42,12 @@
 | Floriculture | Planting flowers in flower pots | Chance to get bonemeal to grow more flowers |
 | Gliding | Flying with an elytra | Chance to obtain fireworks to assist with flying |
 | Hardiness | Taking damage | Chance to take none or minimal damage |
-| Lumberjack | Mining logs and wood | Chance for double drops |
+| Woodcutting | Mining logs and wood | Chance for double drops |
 | Mining | Mining ore with a pickaxe | Chance to automatically smelt ore, or gain double drops |
 | Monster Hunter | Killing monsters | Chance to track down other mobs |
 | Pyromaniac | Using flint and steel or firecharges | Fire induced craziness: Gain fire resistance, speed, weakness, and confusion |
 | Quarrying | Mining other blocks with a pickaxe | Chance at double drops, water bottles, or finding special loot |
 | Riding | Riding mountable animals | Gain better control for increased mount speed |
-| Strength | Attacking players | Gain a blood lust, and increased damage potion effect |
+| Combat | Attacking players | Gain a blood lust, and increased damage potion effect |
 
 > More skills are always possible make a suggestion [here](https://github.com/Dans-Plugins/SimpleSkills/issues/new)
